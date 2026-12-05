@@ -227,46 +227,56 @@ input:disabled{opacity:.6;}
 .actions .btn{min-height:50px;}
 .tip{font-size:12.5px;color:var(--ink-soft);margin-bottom:14px;}
 #printArea{display:none;}
-.rc-wrap{background:#fff;border-radius:14px;overflow:hidden;border:1px solid var(--line);}
-.rc{background:#fff;color:#12161C;font-size:13px;line-height:1.4;}
-.rc-head{background:#12161D;color:#fff;padding:16px;display:flex;justify-content:space-between;gap:12px;}
-.rc-brand{display:flex;gap:12px;min-width:0;align-items:flex-start;}
-.rc-brand img{width:54px;height:54px;object-fit:contain;background:#fff;border-radius:10px;padding:4px;flex-shrink:0;}
-.rc-name{font-weight:800;font-size:16px;overflow-wrap:anywhere;}
-.rc-addr{color:#B9C0CB;font-size:12px;overflow-wrap:anywhere;}
-.rc-title{text-align:right;flex-shrink:0;}
-.rc-title b{display:block;color:#E0912E;font-size:18px;letter-spacing:.05em;}
-.rc-title span{display:block;font-size:12px;color:#B9C0CB;}
-.rc-bar{height:4px;background:#E0912E;}
-.rc-meta{display:flex;justify-content:space-between;gap:10px;padding:14px 16px;}
-.rc-meta small{display:block;font-size:10.5px;color:#8A93A0;font-weight:700;letter-spacing:.06em;margin-bottom:2px;}
-.rc-meta b{font-size:15px;}
-.rc-meta div div{color:#5F6874;font-size:12.5px;}
-.rc-status{align-self:flex-start;color:#fff;font-weight:800;font-size:12px;padding:4px 12px;border-radius:99px;}
-.rc-status.paid{background:#2F8A55;} .rc-status.unpaid{background:#C73A3A;}
+.rc-wrap{background:#fff;border-radius:12px;overflow:hidden;border:1px solid var(--line);}
+.rc{background:#fff;color:#14181E;font-size:12px;line-height:1.35;padding:16px 14px 0;}
+.rc-top{display:flex;justify-content:space-between;gap:14px;align-items:flex-start;}
+.rc-left{min-width:0;}
+.rc-left img{display:block;max-width:130px;max-height:78px;width:auto;height:auto;object-fit:contain;margin-bottom:6px;}
+.rc-doc{font-size:26px;font-weight:800;letter-spacing:-.01em;}
+.rc-from{flex:1;min-width:0;font-size:11.5px;color:#454D58;overflow-wrap:anywhere;}
+.rc-from b{color:#14181E;}
+.rc-from .n{font-weight:800;color:#14181E;font-size:13px;}
+.rc-dates{display:flex;justify-content:space-between;gap:12px;margin:14px 0 8px;font-size:12px;}
+.rc-dates span{display:inline-block;min-width:62px;color:#5F6874;}
+.rc-dates b{font-weight:700;}
+.rc-boxes{display:grid;grid-template-columns:1fr 1fr;margin-bottom:12px;}
 .rc table{width:100%;border-collapse:collapse;}
-.rc th{background:#F1F3F6;font-size:10.5px;letter-spacing:.05em;text-align:right;padding:8px 6px;color:#454D58;}
-.rc th:first-child,.rc td:first-child{text-align:left;padding-left:16px;}
-.rc th:last-child,.rc td:last-child{padding-right:16px;}
-.rc td{padding:9px 6px;border-bottom:1px solid #EEF0F3;text-align:right;vertical-align:top;font-variant-numeric:tabular-nums;}
-.rc td:first-child{overflow-wrap:anywhere;}
-.rc-totals{margin:12px 16px 0 auto;width:min(270px,calc(100% - 32px));}
-.rc-totals div{display:flex;justify-content:space-between;padding:3px 0;color:#5F6874;font-variant-numeric:tabular-nums;}
-.rc-totals .g{background:#12161D;color:#fff;font-weight:800;font-size:15px;padding:9px 10px;border-radius:8px;margin-top:6px;}
-.rc-notes{padding:12px 16px 0;color:#5F6874;font-size:12px;}
-.rc-foot{text-align:center;color:#8A93A0;padding:14px 16px;}
-.rc-pay{margin:4px 16px 16px;border:1px dashed #D5DAE1;border-radius:12px;padding:14px;text-align:center;background:#F8F9FB;}
-.rc-pay h4{margin:0 0 6px;font-size:13px;}
-.rc-pay .acc{font-weight:800;font-size:16px;letter-spacing:.03em;}
-.rc-pay img{width:160px;max-width:70%;height:auto;margin-top:8px;}
-.rc-pay small{display:block;color:#8A93A0;font-style:italic;margin-top:8px;}
+.rc th,.rc td{border:1px solid #14181E;padding:5px 6px;}
+.rc th{background:#F0E4BE;font-size:12.5px;font-weight:800;text-align:center;}
+.rc .kv td.k{width:1%;white-space:nowrap;color:#454D58;font-size:10.5px;}
+.rc .kv td{overflow-wrap:anywhere;font-size:12px;}
+.rc .kv td.st{font-weight:800;}
+.rc .kv td.st.paid{color:#2F8A55;} .rc .kv td.st.unpaid{color:#C73A3A;}
+.rc .items td{text-align:center;vertical-align:top;font-variant-numeric:tabular-nums;}
+.rc .items td.l{text-align:left;overflow-wrap:anywhere;}
+.rc .items td.rt{text-align:right;}
+.rc .items tr.blank td{height:24px;}
+.rc-bottom{display:flex;justify-content:space-between;gap:12px;margin-top:12px;}
+.rc-pm{flex:1;min-width:0;font-size:12px;overflow-wrap:anywhere;}
+.rc-pm div{margin-bottom:8px;}
+.rc-tot{width:min(240px,58%);flex-shrink:0;}
+.rc-tot td{font-variant-numeric:tabular-nums;}
+.rc-tot td:first-child{text-align:right;color:#454D58;}
+.rc-tot td:last-child{text-align:right;width:44%;}
+.rc-tot tr.g td{background:#F0E4BE;font-weight:800;color:#14181E;}
+.rc-thanks{text-align:center;font-weight:800;font-size:14px;margin:16px 0 4px;}
+.rc-pay{display:flex;gap:14px;align-items:center;justify-content:space-between;border-top:1px solid #D5DAE1;margin-top:14px;padding:14px 0;}
+.rc-pay h4{margin:0 0 6px;font-size:15px;}
+.rc-pay .acc{font-weight:800;font-size:17px;letter-spacing:.03em;margin-top:2px;}
+.rc-pay .pt{min-width:0;color:#454D58;overflow-wrap:anywhere;}
+.rc-pay .pt small{display:block;margin-top:8px;color:#8A93A0;font-style:italic;}
+.rc-pay img{display:block;width:min(190px,46vw);height:auto;border:1px solid #D5DAE1;padding:4px;background:#fff;}
+.rc-bar{height:10px;background:#12161D;border-top:3px solid #E0912E;margin:0 -14px;}
+.crop-box{width:100%;max-width:360px;margin:0 auto;aspect-ratio:1;border:2px solid var(--accent);border-radius:12px;overflow:hidden;background:#fff;}
+.crop-box canvas{width:100%;height:100%;display:block;touch-action:none;cursor:grab;}
+input[type=range]{padding:0;min-height:34px;accent-color:var(--accent);}
 @media print{
   @page{size:A4;margin:10mm;}
   body.printing{background:#fff !important;overflow:visible !important;}
   body.printing > *:not(#printArea){display:none !important;}
   body.printing #printArea{display:block !important;}
   .rc{max-width:720px;margin:0 auto;}
-  .rc-head,.rc-bar,.rc-status,.rc-totals .g,.rc th{-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+  .rc-bar,.rc th,.rc-tot tr.g td{-webkit-print-color-adjust:exact;print-color-adjust:exact;}
 }
 </style>
 </head>
@@ -716,7 +726,9 @@ const ICONS = {
 function ic(name,size){ size=size||20; return '<svg class="ic" style="width:'+size+'px;height:'+size+'px" viewBox="0 0 24 24" aria-hidden="true">'+ICONS[name]+'</svg>'; }
 
 /* ===================== STATE & HELPERS ===================== */
-const DEFAULT_BIZ = { name:'My Workshop', phone:'', address:'', note:'Thank you for your business.', logo:'', qrCode:'', bankName:'', accountHolder:'', accountNumber:'', currency:'RM', countryCode:'60' };
+const APP_VERSION='2026-12-05.6';
+async function checkUpdate(){ showToast('Checking…'); try{ const reg=await navigator.serviceWorker.getRegistration(); if(reg) await reg.update(); }catch(e){} setTimeout(()=>location.reload(),400); }
+const DEFAULT_BIZ = { name:'My Workshop', phone:'', address:'', note:'Thank You for Your Business!', logo:'', qrCode:'', bankName:'', accountHolder:'', accountNumber:'', currency:'RM', countryCode:'60', email:'' };
 let state = { business:Object.assign({},DEFAULT_BIZ), receipts:[], inventory:[], meta:{ lastBackup:null } };
 let currentView = 'dashboard';
 let draft = null, editingId = null, invEditId = null, pdfCache = null;
@@ -759,7 +771,7 @@ function dataBundle(){ return { business:state.business, receipts:state.receipts
 function normalize(d){
   const b=Object.assign({},DEFAULT_BIZ,d.business||{});
   const inv=(Array.isArray(d.inventory)?d.inventory:[]).map(p=>Object.assign({},p,{id:safeId(p.id)}));
-  const rec=(Array.isArray(d.receipts)?d.receipts:[]).map(r=>Object.assign({},r,{
+  const rec=(Array.isArray(d.receipts)?d.receipts:[]).map(r=>Object.assign({},r,(r.model||r.plate||r.others)?{}:{model:r.vehicle||''},{
     id:safeId(r.id),
     items:(Array.isArray(r.items)?r.items:[]).map(it=>Object.assign({},it,{id:safeId(it.id),partId:it.partId?safeId(it.partId):it.partId}))
   }));
@@ -863,12 +875,12 @@ async function backupNowToFolder(){
 function setFolderStatus(s){ const el=document.getElementById('folderStatusDot'); if(el) el.style.background = s==='ok'?'var(--green)':'var(--rust)'; }
 
 /* ===================== NAV ===================== */
-const TABS=[{id:'dashboard',label:'Home',icon:'grid'},{id:'receipts',label:'Receipts',icon:'file'},null,{id:'inventory',label:'Stock',icon:'box'},{id:'settings',label:'Settings',icon:'sliders'}];
-const TITLES={dashboard:'Dashboard',receipts:'Receipts',inventory:'Inventory',settings:'Settings'};
+const TABS=[{id:'dashboard',label:'Home',icon:'grid'},{id:'receipts',label:'Invoices',icon:'file'},null,{id:'inventory',label:'Stock',icon:'box'},{id:'settings',label:'Settings',icon:'sliders'}];
+const TITLES={dashboard:'Dashboard',receipts:'Invoices',inventory:'Inventory',settings:'Settings'};
 function buildTabs(){
   document.getElementById('tabbar').innerHTML = TABS.map(t=> t
     ? '<button class="tab" data-view="'+t.id+'" onclick="goView(\''+t.id+'\')">'+ic(t.icon,23)+'<span>'+t.label+'</span></button>'
-    : '<button class="fab" onclick="openReceiptSheet()" aria-label="New receipt">'+ic('plus',26)+'</button>').join('');
+    : '<button class="fab" onclick="openReceiptSheet()" aria-label="New invoice">'+ic('plus',26)+'</button>').join('');
 }
 function goView(v){ currentView=v; closeSheet(); render(); window.scrollTo(0,0); }
 
@@ -988,27 +1000,27 @@ function backupBannerHtml(){
 function viewDashboard(){
   const m=metrics(), recent=[...state.receipts].sort((a,b)=>(b.date||'').localeCompare(a.date||'')).slice(0,5), parts=topParts(5), c=categorySplit(), p=paymentSplit();
   return backupBannerHtml()
-  +'<div class="hero"><div class="tag">Revenue</div><div class="big num">'+fmt(m.revenue)+'</div><div class="sub">'+m.count+' receipt'+(m.count===1?'':'s')+' · profit '+fmt(m.profit)+'</div></div>'
+  +'<div class="hero"><div class="tag">Revenue</div><div class="big num">'+fmt(m.revenue)+'</div><div class="sub">'+m.count+' invoice'+(m.count===1?'':'s')+' · profit '+fmt(m.profit)+'</div></div>'
   +'<div class="stats">'
     +stat('rust','box','Parts cost',fmt(m.cost),'Cost of parts used')
     +stat('green','trend','Gross profit',fmt(m.profit),'Revenue − parts cost')
     +stat('accent','users','Customers',m.customers,'Unique customers')
-    +stat('rust','alert','Outstanding',fmt(m.outstanding),'Unpaid receipts')
+    +stat('rust','alert','Outstanding',fmt(m.outstanding),'Unpaid invoices')
   +'</div>'
   +'<div class="panel"><h2>Revenue vs. parts cost · last 6 months</h2>'
-    +(state.receipts.length?'<div class="chart">'+trendSvg()+'</div><div class="legend"><span><i style="background:var(--steel)"></i>Revenue</span><span><i style="background:var(--accent)"></i>Parts cost</span></div>':'<div class="empty">Add a receipt to see your trend here.</div>')
+    +(state.receipts.length?'<div class="chart">'+trendSvg()+'</div><div class="legend"><span><i style="background:var(--steel)"></i>Revenue</span><span><i style="background:var(--accent)"></i>Parts cost</span></div>':'<div class="empty">Add an invoice to see your trend here.</div>')
   +'</div>'
   +'<div class="panel"><h2>Insights</h2>'
     +(state.receipts.length
       ? donutBlock('Revenue by type',[{l:'Spare parts',v:c.parts,c:'var(--accent)'},{l:'Labour / other',v:c.other,c:'var(--steel)'}])
         +donutBlock('Paid vs. unpaid',[{l:'Paid',v:p.paid,c:'var(--green)'},{l:'Unpaid',v:p.unpaid,c:'var(--rust)'}])
-      : '<div class="empty">Add a receipt to see insights here.</div>')
+      : '<div class="empty">Add an invoice to see insights here.</div>')
   +'</div>'
   +'<div class="panel"><h2>Top spare parts by revenue</h2>'
     +(parts.length?parts.map((x,i)=>'<div class="top-row"><div class="rank">'+(i+1)+'</div><div class="nm">'+escapeHtml(x.name)+'<small>'+x.qty+' sold</small></div><div class="amt num">'+fmt(x.revenue)+'</div></div>').join(''):'<div class="empty">No spare parts used in receipts yet.</div>')
   +'</div>'
-  +'<div class="panel"><h2>Recent receipts</h2>'
-    +(recent.length?recent.map(r=>receiptCard(r)).join(''):'<div class="empty">No receipts yet — tap + to create your first one.</div>')
+  +'<div class="panel"><h2>Recent invoices</h2>'
+    +(recent.length?recent.map(r=>receiptCard(r)).join(''):'<div class="empty">No invoices yet — tap + to create your first one.</div>')
   +'</div>';
 }
 function stat(color,icon,tag,val,sub){
@@ -1018,7 +1030,7 @@ function stat(color,icon,tag,val,sub){
 /* ===================== RECEIPTS LIST ===================== */
 const rf={q:'',status:'all',key:'date',dir:'desc'};
 function viewReceipts(){
-  return '<div class="search-wrap">'+ic('search',18)+'<input id="searchBox" type="search" placeholder="Search customer or vehicle…" value="'+attr(rf.q)+'" oninput="rf.q=this.value;refreshReceiptList()"></div>'
+  return '<div class="search-wrap">'+ic('search',18)+'<input id="searchBox" type="search" placeholder="Search customer, plate or model…" value="'+attr(rf.q)+'" oninput="rf.q=this.value;refreshReceiptList()"></div>'
   +'<div class="chips" id="chips"></div>'
   +'<div class="sortbar"><select id="sortSel" aria-label="Sort by" onchange="rf.key=this.value;refreshReceiptList()">'
     +['date:Date','customer:Customer','total:Total','status:Status'].map(o=>{const [v,l]=o.split(':');return '<option value="'+v+'"'+(rf.key===v?' selected':'')+'>Sort: '+l+'</option>';}).join('')
@@ -1027,7 +1039,7 @@ function viewReceipts(){
 }
 function applyReceiptFilters(){
   const q=rf.q.trim().toLowerCase();
-  const list=state.receipts.filter(r=>(r.customer||'').toLowerCase().includes(q)||(r.vehicle||'').toLowerCase().includes(q)).filter(r=>rf.status==='all'||r.status===rf.status);
+  const list=state.receipts.filter(r=>(r.customer||'').toLowerCase().includes(q)||vehicleSearch(r).includes(q)).filter(r=>rf.status==='all'||r.status===rf.status);
   list.sort((a,b)=>{
     let av,bv;
     if(rf.key==='total'){av=receiptTotals(a).total;bv=receiptTotals(b).total;}
@@ -1046,7 +1058,7 @@ function refreshReceiptList(){
   document.getElementById('dirBtn').title=rf.dir==='asc'?'Ascending':'Descending';
   document.getElementById('dirBtn').setAttribute('aria-label','Sort '+(rf.dir==='asc'?'ascending':'descending')+' (tap to flip)');
   const list=applyReceiptFilters();
-  document.getElementById('receiptList').innerHTML=!state.receipts.length?'<div class="empty">No receipts yet — tap + to create your first one.</div>':(list.length?list.map(r=>receiptCard(r)).join(''):'<div class="empty">No matches.</div>');
+  document.getElementById('receiptList').innerHTML=!state.receipts.length?'<div class="empty">No invoices yet — tap + to create your first one.</div>':(list.length?list.map(r=>receiptCard(r)).join(''):'<div class="empty">No matches.</div>');
 }
 function daysUnpaid(dateStr){
   if(!dateStr) return null; const d=new Date(dateStr+'T00:00:00'); if(isNaN(d)) return null;
@@ -1057,7 +1069,7 @@ function receiptCard(r){
   return '<div class="card">'
     +'<div class="card-top tap" onclick="openReceiptSheet(\''+r.id+'\')">'
       +'<div style="min-width:0"><div class="who">'+escapeHtml(r.customer||'—')+'</div>'
-      +'<div class="meta">'+escapeHtml(r.vehicle||'No vehicle')+'</div>'
+      +'<div class="meta">'+escapeHtml(vehicleText(r)||'No vehicle')+'</div>'
       +'<div class="meta">'+escapeHtml(r.date||'')+' · '+n+' item'+(n===1?'':'s')+'</div></div>'
       +'<div class="total num">'+fmt(t.total)+'</div>'
     +'</div>'
@@ -1078,11 +1090,11 @@ function openReceiptMenu(id){
   const phone=(r.phone||'').replace(/[^0-9+]/g,'');
   openSheet(sheetShell(escapeHtml(r.customer||'Receipt'),
     '<div class="menu-list">'
-    +'<button class="menu-item" onclick="openReceiptPreview(\''+id+'\')">'+ic('share')+'View · Share · Print PDF</button>'
-    +'<button class="menu-item" onclick="openReceiptSheet(\''+id+'\')">'+ic('edit')+'Edit receipt</button>'
+    +'<button class="menu-item" onclick="openReceiptPreview(\''+id+'\')">'+ic('share')+'View · Share · Print invoice</button>'
+    +'<button class="menu-item" onclick="openReceiptSheet(\''+id+'\')">'+ic('edit')+'Edit invoice</button>'
     +'<button class="menu-item" onclick="togglePaid(\''+id+'\');closeSheet()">'+ic('check')+'Mark as '+(r.status==='paid'?'unpaid':'paid')+'</button>'
     +(phone?'<a class="menu-item" href="tel:'+attr(phone)+'">'+ic('phone')+'Call '+escapeHtml(r.phone)+'</a>':'')
-    +'<button class="menu-item danger" onclick="deleteReceipt(\''+id+'\')">'+ic('trash')+'Delete receipt</button>'
+    +'<button class="menu-item danger" onclick="deleteReceipt(\''+id+'\')">'+ic('trash')+'Delete invoice</button>'
     +'</div>',null,true));
 }
 
@@ -1127,11 +1139,12 @@ function viewSettings(){
     +'<div class="field"><label for="bizPhone">Phone</label><input id="bizPhone" type="tel" value="'+attr(b.phone)+'"></div>'
     +'<div class="grid2"><div class="field"><label for="bizCurrency">Currency</label><input id="bizCurrency" value="'+attr(b.currency)+'" maxlength="6" placeholder="RM"></div>'
     +'<div class="field"><label for="bizCC">Country code (WhatsApp)</label><input id="bizCC" inputmode="numeric" value="'+attr(b.countryCode)+'" maxlength="4" placeholder="60"></div></div>'
+    +'<div class="field"><label for="bizEmail">Email / website (optional)</label><input id="bizEmail" type="text" value="'+attr(b.email)+'"></div>'
     +'<div class="field"><label for="bizAddress">Address</label><input id="bizAddress" value="'+attr(b.address)+'"></div>'
     +'<div class="field"><label for="bizNote">Receipt footer note</label><input id="bizNote" value="'+attr(b.note)+'"></div>'
     +'<button class="btn btn-primary btn-block" onclick="saveSettings()">Save</button></div>'
 
-    +'<div class="panel"><h2>Payment details</h2><p class="panel-note">Shown big and centred at the bottom of every PDF receipt so customers can pay straight from it.</p>'
+    +'<div class="panel"><h2>Payment details</h2><p class="panel-note">Shown big and centred at the bottom of every invoice so customers can pay straight from it.</p>'
     +'<div class="logo-row"><div class="logo-preview">'+(b.qrCode?'<img alt="QR" src="'+attr(b.qrCode)+'">':ic('image',24))+'</div>'
     +'<div class="btn-row" style="flex:1"><span class="btn btn-ghost btn-sm file-btn">'+ic('image',16)+' Upload QR code<input type="file" accept="image/*" onchange="uploadImage(this.files[0],\'qrCode\')"></span>'+(b.qrCode?'<button class="btn btn-ghost btn-sm" onclick="removeImage(\'qrCode\')">Remove</button>':'')+'</div></div>'
     +'<div class="field"><label for="bizBankName">Bank name</label><input id="bizBankName" value="'+attr(b.bankName)+'" placeholder="e.g. Maybank"></div>'
@@ -1148,7 +1161,8 @@ function viewSettings(){
 
     +'<div class="panel"><h2>Storage usage</h2>'+storageUsageHtml()
     +'<p class="panel-note" style="margin:12px 0 10px;">Data is saved only in this browser on this device. Clearing it cannot be undone — back up first.</p>'
-    +'<button class="btn btn-danger-ghost btn-sm" onclick="clearAllData()">'+ic('trash',16)+' Clear all data</button></div>';
+    +'<button class="btn btn-danger-ghost btn-sm" onclick="clearAllData()">'+ic('trash',16)+' Clear all data</button></div>'
+    +'<div class="panel"><h2>About</h2><p class="panel-note">Workshop Ledger · version '+APP_VERSION+'. Updates download automatically when you open the app with internet.</p><button class="btn btn-ghost btn-block" onclick="checkUpdate()">'+ic('refresh',18)+' Check for update</button></div>';
 }
 function backupStatusText(){
   const l=state.meta.lastBackup; if(!l) return 'No backup made yet. Make one regularly — it is your safety copy.';
@@ -1170,7 +1184,7 @@ function storageUsageHtml(){
   const display=kb<1024?kb.toFixed(1)+' KB':(kb/1024).toFixed(2)+' MB';
   const pct=Math.min(100,bytes/(50*1024*1024)*100);
   return '<div style="font-size:14px;margin-bottom:8px;">Using <b>'+display+'</b></div><div class="bar"><div style="width:'+Math.max(pct,1).toFixed(1)+'%;background:var(--accent)"></div></div>'
-    +'<div class="small" style="margin-top:6px;">'+state.receipts.length+' receipts · '+state.inventory.length+' inventory items'+(state.business.logo?' · logo attached':'')+(state.business.qrCode?' · QR attached':'')+'</div>';
+    +'<div class="small" style="margin-top:6px;">'+state.receipts.length+' invoices · '+state.inventory.length+' inventory items'+(state.business.logo?' · logo attached':'')+(state.business.qrCode?' · QR attached':'')+'</div>';
 }
 async function clearAllData(){
   if(!await askConfirm('Clear all data?','This permanently deletes all receipts, inventory and settings on this device. Have you made a backup? This cannot be undone.','Continue',true)) return;
@@ -1179,33 +1193,50 @@ async function clearAllData(){
   try{ localStorage.removeItem('workshop_business'); localStorage.removeItem('workshop_receipts'); localStorage.removeItem('workshop_inventory'); localStorage.removeItem('workshop_v2_state'); }catch(e){}
   await save(); render(); showToast('All data cleared');
 }
-function processImage(file,maxDim){
-  return new Promise((resolve,reject)=>{
-    const fr=new FileReader();
-    fr.onerror=reject;
-    fr.onload=()=>{
-      const img=new Image(); img.onerror=reject;
-      img.onload=()=>{
-        let w=img.naturalWidth||1,h=img.naturalHeight||1; const sc=Math.min(1,maxDim/Math.max(w,h)); w=Math.round(w*sc); h=Math.round(h*sc);
-        const c=document.createElement('canvas'); c.width=w; c.height=h; c.getContext('2d').drawImage(img,0,0,w,h);
-        resolve(c.toDataURL('image/png'));
-      };
-      img.src=fr.result;
-    };
-    fr.readAsDataURL(file);
-  });
-}
-async function uploadImage(file,field){
+let crop=null;
+function uploadImage(file,field){
   if(!file) return;
-  try{ state.business[field]=await processImage(file,field==='qrCode'?800:500); await save(); render(); showToast(field==='logo'?'Logo updated':'QR code updated'); }
-  catch(e){ showToast('That image could not be read'); }
+  const fr=new FileReader(); fr.onerror=()=>showToast('That image could not be read');
+  fr.onload=()=>{ const img=new Image(); img.onerror=()=>showToast('That image could not be read'); img.onload=()=>openCropSheet(img,field); img.src=fr.result; };
+  fr.readAsDataURL(file);
+}
+function openCropSheet(img,field){
+  const C=600, w=img.naturalWidth||1, h=img.naturalHeight||1, min=C/Math.max(w,h);
+  crop={img,field,C,w,h,min,s:min,x:(C-w*min)/2,y:(C-h*min)/2,out:field==='qrCode'?700:500};
+  openSheet(sheetShell(field==='qrCode'?'Crop QR code':'Crop logo',
+    '<p class="tip">Drag to move and use the slider to zoom. '+(field==='qrCode'?'Zoom in until the QR code fills the square, leaving only a thin white margin.':'Keep the whole logo inside the square.')+'</p>'
+    +'<div class="crop-box"><canvas id="cropCv" width="'+C+'" height="'+C+'"></canvas></div>'
+    +'<div class="field" style="margin-top:14px"><label for="cropZoom">Zoom</label><input id="cropZoom" type="range" min="0" max="100" value="0" oninput="cropZoom(this.value)"></div>'
+    +'<button class="btn btn-ghost btn-block" onclick="cropReset()">Reset (show whole image)</button>',
+    '<button class="btn btn-primary" onclick="cropSave()">Use this</button>'));
+  const cv=document.getElementById('cropCv'); let drag=null;
+  cv.onpointerdown=e=>{ cv.setPointerCapture(e.pointerId); drag={x:e.clientX,y:e.clientY}; };
+  cv.onpointermove=e=>{ if(!drag||!crop) return; const k=crop.C/cv.getBoundingClientRect().width; crop.x+=(e.clientX-drag.x)*k; crop.y+=(e.clientY-drag.y)*k; drag={x:e.clientX,y:e.clientY}; drawCrop(); };
+  cv.onpointerup=cv.onpointercancel=()=>{ drag=null; };
+  cv.onwheel=e=>{ e.preventDefault(); const z=document.getElementById('cropZoom'); z.value=Math.max(0,Math.min(100,+z.value-Math.sign(e.deltaY)*4)); cropZoom(z.value); };
+  drawCrop();
+}
+function drawCrop(){
+  const cv=document.getElementById('cropCv'); if(!cv||!crop) return; const x=cv.getContext('2d');
+  x.fillStyle='#fff'; x.fillRect(0,0,crop.C,crop.C); x.drawImage(crop.img,crop.x,crop.y,crop.w*crop.s,crop.h*crop.s);
+}
+function cropZoom(v){
+  if(!crop) return; const ns=crop.min*(1+v/100*9), c=crop.C/2, cx=(c-crop.x)/crop.s, cy=(c-crop.y)/crop.s;
+  crop.s=ns; crop.x=c-cx*ns; crop.y=c-cy*ns; drawCrop();
+}
+function cropReset(){ if(!crop) return; crop.s=crop.min; crop.x=(crop.C-crop.w*crop.min)/2; crop.y=(crop.C-crop.h*crop.min)/2; const z=document.getElementById('cropZoom'); if(z) z.value=0; drawCrop(); }
+async function cropSave(){
+  if(!crop) return; const cv=document.getElementById('cropCv'), o=document.createElement('canvas'); o.width=o.height=crop.out;
+  const x=o.getContext('2d'); x.fillStyle='#fff'; x.fillRect(0,0,o.width,o.height); x.drawImage(cv,0,0,o.width,o.height);
+  const f=crop.field; state.business[f]=o.toDataURL('image/jpeg',0.92); crop=null;
+  await save(); closeSheet(); render(); showToast(f==='logo'?'Logo updated':'QR code updated');
 }
 function removeImage(field){ state.business[field]=''; save(); render(); showToast(field==='logo'?'Logo removed':'QR code removed'); }
 function saveSettings(){
   const g=id=>{const e=document.getElementById(id);return e?e.value:null;};
   const b=state.business;
-  b.name=(g('bizName')||'').trim()||'My Workshop'; b.phone=g('bizPhone')||''; b.address=g('bizAddress')||'';
-  b.note=g('bizNote')||'Thank you for your business.'; b.currency=(g('bizCurrency')||'').trim()||'RM'; b.countryCode=(g('bizCC')||'').replace(/\D/g,'')||'60';
+  b.name=(g('bizName')||'').trim()||'My Workshop'; b.phone=g('bizPhone')||''; b.address=g('bizAddress')||''; b.email=g('bizEmail')||'';
+  b.note=g('bizNote')||'Thank You for Your Business!'; b.currency=(g('bizCurrency')||'').trim()||'RM'; b.countryCode=(g('bizCC')||'').replace(/\D/g,'')||'60';
   b.bankName=g('bizBankName')||''; b.accountHolder=g('bizAccountHolder')||''; b.accountNumber=g('bizAccountNumber')||'';
   save(); render(); showToast('Settings saved');
 }
@@ -1271,11 +1302,11 @@ function askConfirm(title,msg,okLabel,danger){
 function dlgDone(v){ document.getElementById('dialogRoot').innerHTML=''; const r=dialogResolve; dialogResolve=null; if(r) r(v); }
 
 /* ===================== RECEIPT SHEET ===================== */
-function blankDraft(){ return {id:uid(),date:todayStr(),customer:'',phone:'',vehicle:'',status:'unpaid',notes:'',taxPercent:0,discount:0,items:[]}; }
+function blankDraft(){ return {id:uid(),date:todayStr(),customer:'',phone:'',plate:'',model:'',others:'',payMethod:'',status:'unpaid',notes:'',taxPercent:0,discount:0,items:[]}; }
 function openReceiptSheet(id){
   if(id){ const r=state.receipts.find(x=>x.id===id); if(!r) return; draft=JSON.parse(JSON.stringify(r)); if(draft.taxPercent==null) draft.taxPercent=0; if(draft.discount==null) draft.discount=0; editingId=id; }
   else { draft=blankDraft(); editingId=null; }
-  openSheet(sheetShell(editingId?'Edit receipt':'New receipt',receiptFormHtml(),
+  openSheet(sheetShell(editingId?'Edit invoice':'New invoice',receiptFormHtml(),
     '<button class="btn btn-primary" onclick="saveDraft(false)">Save</button><button class="btn btn-accent" onclick="saveDraft(true)">Save &amp; Share</button>'));
   renderItemsSection(); renderTotalsBox();
 }
@@ -1284,8 +1315,11 @@ function receiptFormHtml(){
   return '<div class="field"><label for="f_customer">Customer name *</label><input id="f_customer" autocomplete="off" value="'+attr(b.customer)+'" placeholder="e.g. Ahmad Fauzi" oninput="draft.customer=this.value"></div>'
   +'<div class="grid2"><div class="field"><label for="f_phone">Phone</label><input id="f_phone" type="tel" value="'+attr(b.phone)+'" placeholder="012-3456789" oninput="draft.phone=this.value"></div>'
   +'<div class="field"><label for="f_date">Date</label><input id="f_date" type="date" value="'+attr(b.date)+'" oninput="draft.date=this.value"></div></div>'
-  +'<div class="field"><label for="f_vehicle">Vehicle / device</label><input id="f_vehicle" autocomplete="off" value="'+attr(b.vehicle)+'" placeholder="e.g. Honda Wave 125, ABC1234" oninput="draft.vehicle=this.value"></div>'
+  +'<div class="grid2"><div class="field"><label for="f_plate">Plate no.</label><input id="f_plate" autocomplete="off" autocapitalize="characters" style="text-transform:uppercase" value="'+attr(b.plate)+'" placeholder="e.g. ABC 1234" oninput="draft.plate=this.value.toUpperCase()"></div>'
+  +'<div class="field"><label for="f_model">Car model</label><input id="f_model" autocomplete="off" value="'+attr(b.model)+'" placeholder="e.g. Proton Wira 1.5" oninput="draft.model=this.value"></div></div>'
+  +'<div class="field"><label for="f_others">Others (VIN, colour, mileage…)</label><input id="f_others" autocomplete="off" value="'+attr(b.others)+'" placeholder="e.g. VIN / chassis no." oninput="draft.others=this.value"></div>'
   +'<div class="field"><label for="f_status">Status</label><select id="f_status" onchange="draft.status=this.value"><option value="unpaid"'+(b.status==='unpaid'?' selected':'')+'>Unpaid</option><option value="paid"'+(b.status==='paid'?' selected':'')+'>Paid</option></select></div>'
+  +'<div class="field"><label for="f_pm">Payment method</label><select id="f_pm" onchange="draft.payMethod=this.value">'+['','Cash','Bank transfer','QR / e-wallet','Card','Cheque'].map(o=>'<option value="'+o+'"'+((b.payMethod||'')===o?' selected':'')+'>'+(o||'—')+'</option>').join('')+'</select></div>'
   +'<div class="field"><label for="invSearchInput">Add part from inventory</label><input id="invSearchInput" type="search" autocomplete="off" placeholder="Search spare parts…" oninput="renderInvSuggestions(this.value)" onfocus="renderInvSuggestions(this.value)"><div id="invSuggestions" class="inv-suggest"></div></div>'
   +'<button class="btn btn-ghost btn-block" style="margin-bottom:14px" onclick="addCustomItemToDraft()">'+ic('plus',18)+' Add custom item (labour / other)</button>'
   +'<span class="lbl">Items</span><div id="itemsSection"></div>'
@@ -1366,13 +1400,13 @@ function saveDraft(exportAfter){
   const idx=state.receipts.findIndex(r=>r.id===draft.id);
   if(idx>-1) state.receipts[idx]=draft; else state.receipts.push(draft);
   save();
-  const savedId=draft.id; currentView='receipts'; render(); window.scrollTo(0,0); showToast('Receipt saved');
+  const savedId=draft.id; currentView='receipts'; render(); window.scrollTo(0,0); showToast('Invoice saved');
   if(exportAfter) openReceiptPreview(savedId); else closeSheet();
 }
 async function deleteReceipt(id){
-  if(!await askConfirm('Delete this receipt?','Stock used will be restored. This cannot be undone.','Delete',true)) return;
+  if(!await askConfirm('Delete this invoice?','Stock used will be restored. This cannot be undone.','Delete',true)) return;
   const r=state.receipts.find(r=>r.id===id); if(r) adjustStock(r,+1);
-  state.receipts=state.receipts.filter(r=>r.id!==id); save(); closeSheet(); render(); showToast('Receipt deleted');
+  state.receipts=state.receipts.filter(r=>r.id!==id); save(); closeSheet(); render(); showToast('Invoice deleted');
 }
 
 /* ===================== INVENTORY SHEETS ===================== */
@@ -1421,28 +1455,31 @@ function saveRestock(id){
 
 /* ===================== RECEIPT OUTPUT: preview, PDF, share, WhatsApp, print ===================== */
 const IS_IOS = /iP(hone|ad|od)/.test(navigator.userAgent) || (navigator.platform==='MacIntel' && navigator.maxTouchPoints>1);
+const vehicleText = r => [r.plate,r.model].filter(Boolean).join(' · ') || r.others || r.vehicle || '';
+const vehicleSearch = r => [r.plate,r.model,r.others,r.vehicle].join(' ').toLowerCase();
 const rcode = r => String(r.id).slice(-6).toUpperCase();
-const pdfName = r => 'receipt-'+(r.customer||'customer').replace(/[^A-Za-z0-9]+/g,'_').toLowerCase()+'-'+(r.date||'')+'.pdf';
+const pdfName = r => 'invoice-'+(r.customer||'customer').replace(/[^A-Za-z0-9]+/g,'_').toLowerCase()+'-'+(r.date||'')+'.pdf';
 
 function receiptHtml(r){
-  const t=receiptTotals(r), b=state.business, paid=r.status==='paid', C=escapeHtml(cur());
-  const rows=(r.items||[]).map(it=>'<tr><td>'+escapeHtml(it.desc||'(item)')+'</td><td>'+(Number(it.qty)||0)+'</td><td>'+money(it.price)+'</td><td><b>'+money((Number(it.price)||0)*(Number(it.qty)||0))+'</b></td></tr>').join('');
+  const t=receiptTotals(r), b=state.business, paid=r.status==='paid', C=escapeHtml(cur()), items=r.items||[];
+  let rows=items.map(it=>'<tr><td class="l">'+escapeHtml(it.desc||'(item)')+'</td><td>'+(Number(it.qty)||0)+'</td><td class="rt">'+money(it.price)+'</td><td class="rt">'+money((Number(it.price)||0)*(Number(it.qty)||0))+'</td></tr>').join('');
+  for(let i=items.length;i<5;i++) rows+='<tr class="blank"><td class="l">&nbsp;</td><td></td><td></td><td></td></tr>';
+  const kv=(k,v,cls)=>'<tr><td class="k">'+k+'</td><td class="'+(cls||'')+'">'+(v?escapeHtml(v):'&nbsp;')+'</td></tr>';
+  const veh=r.plate||r.model||r.others ? [r.plate,r.model,r.others] : ['',r.vehicle||'',''];
   const pay=(b.qrCode||b.accountNumber)
-    ? '<div class="rc-pay"><h4>Scan to Pay</h4>'+(b.bankName?'<div>'+escapeHtml(b.bankName)+'</div>':'')+(b.accountHolder?'<div>'+escapeHtml(b.accountHolder)+'</div>':'')
-      +(b.accountNumber?'<div class="acc">'+escapeHtml(b.accountNumber)+'</div>':'')+(b.qrCode?'<img alt="Payment QR" src="'+attr(b.qrCode)+'">':'')
-      +'<small>Please share this receipt as proof once payment is made.</small></div>':'';
-  return '<div class="rc"><div class="rc-head"><div class="rc-brand">'+(b.logo?'<img alt="" src="'+attr(b.logo)+'">':'')
-    +'<div style="min-width:0"><div class="rc-name">'+escapeHtml(b.name||'Workshop')+'</div>'+(b.address?'<div class="rc-addr">'+escapeHtml(b.address)+'</div>':'')+(b.phone?'<div class="rc-addr">Tel: '+escapeHtml(b.phone)+'</div>':'')+'</div></div>'
-    +'<div class="rc-title"><b>RECEIPT</b><span>No. '+rcode(r)+'</span><span>'+escapeHtml(r.date||'')+'</span></div></div><div class="rc-bar"></div>'
-    +'<div class="rc-meta"><div><small>BILL TO</small><b>'+escapeHtml(r.customer||'-')+'</b>'+(r.phone?'<div>'+escapeHtml(r.phone)+'</div>':'')+(r.vehicle?'<div>'+escapeHtml(r.vehicle)+'</div>':'')+'</div>'
-    +'<div class="rc-status '+(paid?'paid':'unpaid')+'">'+(paid?'PAID':'UNPAID')+'</div></div>'
-    +'<table><thead><tr><th>DESCRIPTION</th><th>QTY</th><th>PRICE</th><th>AMOUNT</th></tr></thead><tbody>'+rows+'</tbody></table>'
-    +'<div class="rc-totals"><div><span>Subtotal</span><span>'+C+' '+money(t.subtotal)+'</span></div>'
-    +(t.tax?'<div><span>Tax ('+(Number(r.taxPercent)||0)+'%)</span><span>'+C+' '+money(t.tax)+'</span></div>':'')
-    +(t.discount?'<div><span>Discount</span><span>-'+C+' '+money(t.discount)+'</span></div>':'')
-    +'<div class="g"><span>TOTAL</span><span>'+C+' '+money(t.total)+'</span></div></div>'
-    +(r.notes?'<div class="rc-notes">Notes: '+escapeHtml(r.notes)+'</div>':'')
-    +'<div class="rc-foot">'+escapeHtml(b.note||'Thank you for your business.')+'</div>'+pay+'</div>';
+    ? '<div class="rc-pay"><div class="pt"><h4>Scan to Pay</h4>'+(b.bankName?'<div>'+escapeHtml(b.bankName)+'</div>':'')+(b.accountHolder?'<div>'+escapeHtml(b.accountHolder)+'</div>':'')
+      +(b.accountNumber?'<div class="acc">'+escapeHtml(b.accountNumber)+'</div>':'')+'<small>Please send proof of payment once paid.</small></div>'
+      +(b.qrCode?'<img alt="Payment QR" src="'+attr(b.qrCode)+'">':'')+'</div>':'';
+  return '<div class="rc"><div class="rc-top"><div class="rc-left">'+(b.logo?'<img alt="" src="'+attr(b.logo)+'">':'')+'<div class="rc-doc">Invoice</div></div>'
+    +'<div class="rc-from"><b>FROM:</b><div class="n">'+escapeHtml(b.name||'Workshop')+'</div>'+(b.address?'<div>'+escapeHtml(b.address)+'</div>':'')+(b.phone?'<div>Tel: '+escapeHtml(b.phone)+'</div>':'')+(b.email?'<div>'+escapeHtml(b.email)+'</div>':'')+'</div></div>'
+    +'<div class="rc-dates"><div><span>Date</span>: <b>'+escapeHtml(r.date||'')+'</b></div><div><span>Invoice #</span>: <b>'+rcode(r)+'</b></div></div>'
+    +'<div class="rc-boxes"><table class="kv"><thead><tr><th colspan="2">Customer Details</th></tr></thead><tbody>'+kv('Name',r.customer)+kv('Phone',r.phone)+kv('Status',paid?'PAID':'UNPAID','st '+(paid?'paid':'unpaid'))+'</tbody></table>'
+    +'<table class="kv"><thead><tr><th colspan="2">Vehicle Details</th></tr></thead><tbody>'+kv('Plate No',veh[0])+kv('Car Model',veh[1])+kv('Others',veh[2])+'</tbody></table></div>'
+    +'<table class="items"><thead><tr><th>Descriptions</th><th style="width:15%">Qty</th><th style="width:19%">Unit Price</th><th style="width:20%">Total Price</th></tr></thead><tbody>'+rows+'</tbody></table>'
+    +'<div class="rc-bottom"><div class="rc-pm"><div><b>Payment Method</b> : '+escapeHtml(r.payMethod||'')+'</div><div><b>Remarks</b> : '+escapeHtml(r.notes||'')+'</div></div>'
+    +'<table class="rc-tot"><tr><td>Subtotal</td><td>'+C+' '+money(t.subtotal)+'</td></tr><tr><td>Discount</td><td>'+C+' '+money(t.discount)+'</td></tr><tr><td>Tax / VAT'+(Number(r.taxPercent)?' ('+(Number(r.taxPercent)||0)+'%)':'')+'</td><td>'+C+' '+money(t.tax)+'</td></tr>'
+    +'<tr class="g"><td>Total Amount Due</td><td>'+C+' '+money(t.total)+'</td></tr><tr><td>Amount Paid</td><td>'+C+' '+money(paid?t.total:0)+'</td></tr></table></div>'
+    +'<div class="rc-thanks">'+escapeHtml(b.note||'Thank You for Your Business!')+'</div>'+pay+'<div class="rc-bar"></div></div>';
 }
 
 function getImageSize(dataUrl){ return new Promise(res=>{ const i=new Image(); i.onload=()=>res({w:i.naturalWidth||1,h:i.naturalHeight||1}); i.onerror=()=>res(null); i.src=dataUrl; }); }
@@ -1456,94 +1493,101 @@ async function buildPdfDoc(id){
   const r=state.receipts.find(r=>r.id===id); if(!r) return null;
   if(!(window.jspdf&&window.jspdf.jsPDF)){ showToast('PDF engine not available'); return null; }
   const {jsPDF}=window.jspdf; const doc=new jsPDF({unit:'pt',format:'a4'});
-  const pw=doc.internal.pageSize.getWidth(), ph=doc.internal.pageSize.getHeight(), M=36, limit=ph-56, C=cur(), biz=state.business, t=receiptTotals(r), paid=r.status==='paid';
-  let y=0; const m=n=>money(n);
-  const need=h=>{ if(y+h>limit){ doc.addPage(); y=44; } };
+  const pw=doc.internal.pageSize.getWidth(), ph=doc.internal.pageSize.getHeight(), M=40, limit=ph-46, C=cur(), biz=state.business, t=receiptTotals(r), paid=r.status==='paid';
+  const BEIGE=[240,228,190], INK=[20,24,30], GREY=[95,104,116]; const m=money; const code=rcode(r);
+  let y=40; doc.setLineWidth(0.7); doc.setDrawColor(0);
+  const fit=(txt,w,size,style)=>{ doc.setFont('helvetica',style||'normal'); let s=size; doc.setFontSize(s); txt=String(txt||''); while(doc.getTextWidth(txt)>w&&s>7.5){ s-=0.5; doc.setFontSize(s); } if(doc.getTextWidth(txt)>w){ while(txt.length>1&&doc.getTextWidth(txt+'...')>w) txt=txt.slice(0,-1); txt+='...'; } return txt; };
 
-  /* ---- header band ---- */
-  const hasLogo=!!biz.logo, LB=62, textX=hasLogo?M+LB+14:M, tw=pw-M-150-textX;
-  doc.setFont('helvetica','bold'); doc.setFontSize(17);
-  const nameLines=doc.splitTextToSize(biz.name||'Workshop',tw).slice(0,2);
-  doc.setFont('helvetica','normal'); doc.setFontSize(9);
-  const addrLines=biz.address?doc.splitTextToSize(biz.address,tw).slice(0,3):[];
-  const textH=nameLines.length*21+addrLines.length*12+(biz.phone?12:0);
-  const bandH=Math.max(92,22+textH+16,hasLogo?18+LB+16:0);
-  doc.setFillColor(18,22,29); doc.rect(0,0,pw,bandH,'F');
-  doc.setFillColor(224,145,46); doc.rect(0,bandH,pw,4,'F');
-  if(hasLogo){
-    doc.setFillColor(255,255,255); doc.roundedRect(M,18,LB,LB,9,9,'F');
-    try{ await fitImage(doc,biz.logo,M+4,22,LB-8,LB-8); }catch(e){}
+  /* ---- top: logo + title (left), FROM block (right) ---- */
+  let ly=y;
+  if(biz.logo){
+    const s=await getImageSize(biz.logo); const bw=130,bh=78; let w=bw,h=bh; if(s){ const k=Math.min(bw/s.w,bh/s.h); w=s.w*k; h=s.h*k; }
+    try{ doc.addImage(biz.logo,imgFmt(biz.logo),M,y,w,h); ly=y+h; }catch(e){}
   }
-  let ty=40; doc.setTextColor(255,255,255); doc.setFont('helvetica','bold'); doc.setFontSize(17);
-  nameLines.forEach((l,i)=>{ doc.text(l,textX,ty+i*21); }); ty+=(nameLines.length-1)*21+17;
-  doc.setFont('helvetica','normal'); doc.setFontSize(9); doc.setTextColor(185,192,203);
-  addrLines.forEach(l=>{ doc.text(l,textX,ty); ty+=12; });
-  if(biz.phone){ doc.text('Tel: '+biz.phone,textX,ty); }
-  doc.setFont('helvetica','bold'); doc.setFontSize(21); doc.setTextColor(224,145,46); doc.text('RECEIPT',pw-M,42,{align:'right'});
-  doc.setFont('helvetica','normal'); doc.setFontSize(10); doc.setTextColor(255,255,255); doc.text('No. '+rcode(r),pw-M,60,{align:'right'});
-  doc.setTextColor(185,192,203); doc.text(r.date||'',pw-M,75,{align:'right'});
+  doc.setFont('helvetica','bold'); doc.setFontSize(27); doc.setTextColor(...INK);
+  const titleY=ly+(biz.logo?34:22); doc.text('Invoice',M,titleY);
+  const fx=pw/2+24, fw=pw-M-fx; let fy=y+8;
+  doc.setFontSize(10); doc.text('FROM:',fx,fy); fy+=15;
+  doc.setFontSize(11.5); doc.splitTextToSize(biz.name||'Workshop',fw).slice(0,2).forEach(l=>{ doc.text(l,fx,fy); fy+=14; });
+  doc.setFont('helvetica','normal'); doc.setFontSize(9.5); doc.setTextColor(...GREY);
+  if(biz.address) doc.splitTextToSize(biz.address,fw).slice(0,4).forEach(l=>{ doc.text(l,fx,fy); fy+=12.5; });
+  if(biz.phone){ doc.text('Tel: '+biz.phone,fx,fy); fy+=12.5; }
+  if(biz.email){ doc.text(doc.splitTextToSize(biz.email,fw)[0],fx,fy); fy+=12.5; }
+  y=Math.max(titleY+6,fy)+16;
 
-  /* ---- bill to + status ---- */
-  y=bandH+4+28; const y0=y;
-  doc.setFont('helvetica','bold'); doc.setFontSize(8); doc.setTextColor(140,147,158); doc.text('BILL TO',M,y); y+=15;
-  doc.setFontSize(13); doc.setTextColor(18,22,28); doc.text(r.customer||'-',M,y); y+=15;
-  doc.setFont('helvetica','normal'); doc.setFontSize(10); doc.setTextColor(95,104,116);
-  if(r.phone){ doc.text(r.phone,M,y); y+=13; }
-  if(r.vehicle){ doc.splitTextToSize(r.vehicle,pw-2*M-120).forEach(l=>{ doc.text(l,M,y); y+=13; }); }
-  const bw=72; paid?doc.setFillColor(47,138,85):doc.setFillColor(199,58,58);
-  doc.roundedRect(pw-M-bw,y0-10,bw,22,11,11,'F');
-  doc.setFont('helvetica','bold'); doc.setFontSize(10); doc.setTextColor(255,255,255); doc.text(paid?'PAID':'UNPAID',pw-M-bw/2,y0+5,{align:'center'});
-  y=Math.max(y,y0+24)+14;
+  /* ---- date / invoice no ---- */
+  doc.setFontSize(10); doc.setTextColor(...INK);
+  const dl=(label,val,x)=>{ doc.setFont('helvetica','normal'); doc.setTextColor(...GREY); doc.text(label,x,y); doc.setTextColor(...INK); doc.text(':',x+66,y); doc.setFont('helvetica','bold'); doc.text(String(val||''),x+76,y); };
+  dl('Date',r.date,M); dl('Invoice #',code,fx); y+=16;
+
+  /* ---- customer / vehicle boxes ---- */
+  const bw2=(pw-2*M)/2, hh=22, rh=19, kw=74;
+  const veh=(r.plate||r.model||r.others)?[r.plate,r.model,r.others]:['',r.vehicle||'',''];
+  const box=(x,title,rows)=>{
+    doc.setFillColor(...BEIGE); doc.setDrawColor(0); doc.rect(x,y,bw2,hh,'FD'); doc.setFont('helvetica','bold'); doc.setFontSize(11.5); doc.setTextColor(...INK); doc.text(title,x+bw2/2,y+15,{align:'center'});
+    rows.forEach((rw,i)=>{ const ry=y+hh+i*rh; doc.rect(x,ry,bw2,rh); doc.line(x+kw,ry,x+kw,ry+rh);
+      doc.setFont('helvetica','normal'); doc.setFontSize(9); doc.setTextColor(...GREY); doc.text(rw[0],x+6,ry+13);
+      if(rw[2]) doc.setTextColor(...rw[2]); else doc.setTextColor(...INK);
+      doc.text(fit(rw[1],bw2-kw-12,9.5,rw[2]?'bold':'normal'),x+kw+6,ry+13); });
+  };
+  box(M,'Customer Details',[['Name',r.customer||''],['Phone',r.phone||''],['Status',paid?'PAID':'UNPAID',paid?[47,138,85]:[199,58,58]]]);
+  box(M+bw2,'Vehicle Details',[['Plate No',veh[0]],['Car Model',veh[1]],['Others',veh[2]]]);
+  y+=hh+3*rh+18;
 
   /* ---- items table ---- */
-  const qtyX=pw-M-190, priceX=pw-M-108, amtX=pw-M-8, descW=qtyX-46-(M+8);
-  const head=()=>{ doc.setFillColor(241,243,246); doc.rect(M,y,pw-2*M,22,'F'); doc.setFont('helvetica','bold'); doc.setFontSize(8.5); doc.setTextColor(69,77,88);
-    doc.text('DESCRIPTION',M+8,y+14); doc.text('QTY',qtyX,y+14,{align:'right'}); doc.text('PRICE',priceX,y+14,{align:'right'}); doc.text('AMOUNT ('+C+')',amtX,y+14,{align:'right'}); y+=22; };
-  need(60); head();
-  doc.setFont('helvetica','normal'); doc.setFontSize(10);
-  (r.items||[]).forEach(it=>{
-    const amt=(Number(it.price)||0)*(Number(it.qty)||0), lines=doc.splitTextToSize(it.desc||'(item)',descW), rh=14*lines.length+10;
-    if(y+rh>limit){ doc.addPage(); y=44; head(); doc.setFont('helvetica','normal'); doc.setFontSize(10); }
-    doc.setTextColor(18,22,28); doc.text(lines,M+8,y+14);
-    doc.text(String(Number(it.qty)||0),qtyX,y+14,{align:'right'}); doc.text(m(it.price),priceX,y+14,{align:'right'});
-    doc.setFont('helvetica','bold'); doc.text(m(amt),amtX,y+14,{align:'right'}); doc.setFont('helvetica','normal');
-    y+=rh; doc.setDrawColor(232,235,239); doc.line(M,y,pw-M,y);
+  const cw=[pw-2*M-60-82-92,60,82,92], cx=[M,M+cw[0],M+cw[0]+cw[1],M+cw[0]+cw[1]+cw[2]];
+  const th=()=>{ doc.setDrawColor(0); ['Descriptions','Quantity','Unit Price','Total Price'].forEach((h,i)=>{ doc.setFillColor(...BEIGE); doc.rect(cx[i],y,cw[i],22,'FD'); doc.setFont('helvetica','bold'); doc.setFontSize(11); doc.setTextColor(...INK); doc.text(h,cx[i]+cw[i]/2,y+15,{align:'center'}); }); y+=22; };
+  th(); doc.setFont('helvetica','normal'); doc.setFontSize(10);
+  const items=r.items||[];
+  items.forEach(it=>{
+    const amt=(Number(it.price)||0)*(Number(it.qty)||0); doc.setFont('helvetica','normal'); doc.setFontSize(10);
+    const lines=doc.splitTextToSize(it.desc||'(item)',cw[0]-14), rhh=Math.max(21,lines.length*13+9);
+    if(y+rhh>limit){ doc.addPage(); y=44; th(); }
+    for(let i=0;i<4;i++) doc.rect(cx[i],y,cw[i],rhh);
+    doc.setTextColor(...INK); doc.text(lines,cx[0]+6,y+14); doc.text(String(Number(it.qty)||0),cx[1]+cw[1]/2,y+14,{align:'center'});
+    doc.text(m(it.price),cx[2]+cw[2]-6,y+14,{align:'right'}); doc.text(m(amt),cx[3]+cw[3]-6,y+14,{align:'right'}); y+=rhh;
   });
+  let pad=Math.max(0,4-items.length);
+  while(pad>0&&y+21<limit-300){ for(let i=0;i<4;i++) doc.rect(cx[i],y,cw[i],21); y+=21; pad--; }
 
-  /* ---- totals ---- */
-  need(110); y+=14; const lx=pw-M-210;
-  doc.setFontSize(10); doc.setTextColor(95,104,116);
-  const line=(a,b)=>{ doc.text(a,lx,y); doc.text(b,amtX,y,{align:'right'}); y+=16; };
-  line('Subtotal',C+' '+m(t.subtotal));
-  if(t.tax) line('Tax ('+(Number(r.taxPercent)||0)+'%)',C+' '+m(t.tax));
-  if(t.discount) line('Discount','-'+C+' '+m(t.discount));
-  y+=2; doc.setFillColor(18,22,29); doc.roundedRect(lx-10,y-6,218,32,6,6,'F');
-  doc.setFont('helvetica','bold'); doc.setFontSize(12); doc.setTextColor(255,255,255);
-  doc.text('TOTAL',lx,y+14); doc.text(C+' '+m(t.total),amtX,y+14,{align:'right'}); y+=48;
+  /* ---- payment method / remarks + totals ---- */
+  if(y+130>limit){ doc.addPage(); y=44; }
+  y+=16; const by=y, tx=pw-M-236, lw=136;
+  doc.setFontSize(10); doc.setTextColor(...INK); doc.setFont('helvetica','bold'); doc.text('Payment Method',M,by+13); doc.setFont('helvetica','normal'); doc.text(': '+(r.payMethod||''),M+88,by+13);
+  doc.setFont('helvetica','bold'); doc.text('Remarks',M,by+38); doc.setFont('helvetica','normal');
+  const nl=doc.splitTextToSize(': '+(r.notes||''),tx-M-98-12).slice(0,6); doc.text(nl,M+88,by+38);
+  const trow=(i,label,val,hl)=>{ const ry=by+i*20; if(hl){ doc.setFillColor(...BEIGE); doc.rect(tx,ry,236,20,'FD'); } else doc.rect(tx,ry,236,20); doc.line(tx+lw,ry,tx+lw,ry+20);
+    doc.setFont('helvetica',hl?'bold':'normal'); doc.setFontSize(9.5); doc.setTextColor(...(hl?INK:GREY)); doc.text(label,tx+lw-6,ry+14,{align:'right'});
+    doc.setTextColor(...INK); doc.setFont('helvetica',hl?'bold':'normal'); doc.text(val,tx+236-6,ry+14,{align:'right'}); };
+  trow(0,'Subtotal',C+' '+m(t.subtotal)); trow(1,'Discount',C+' '+m(t.discount)); trow(2,'Tax / VAT'+(Number(r.taxPercent)?' ('+(Number(r.taxPercent)||0)+'%)':''),C+' '+m(t.tax));
+  trow(3,'Total Amount Due',C+' '+m(t.total),true); trow(4,'Amount Paid',C+' '+m(paid?t.total:0));
+  y=by+5*20+26;
 
-  /* ---- notes / footer ---- */
-  doc.setFont('helvetica','normal'); doc.setFontSize(9.5);
-  if(r.notes){ doc.setTextColor(95,104,116); const nl=doc.splitTextToSize('Notes: '+r.notes,pw-2*M); need(13*nl.length+16); doc.text(nl,M,y); y+=13*nl.length+12; }
-  need(40); doc.setTextColor(140,147,158); doc.text(biz.note||'Thank you for your business.',pw/2,y,{align:'center'}); y+=22;
+  /* ---- thank you ---- */
+  doc.setFont('helvetica','bold'); doc.setFontSize(12.5); doc.setTextColor(...INK);
+  const tl=doc.splitTextToSize(biz.note||'Thank You for Your Business!',pw-2*M); need2(tl.length*15+8); doc.text(tl,pw/2,y,{align:'center'}); y+=tl.length*15+10;
+  function need2(h){ if(y+h>limit){ doc.addPage(); y=44; } }
 
-  /* ---- payment box ---- */
+  /* ---- payment block: details on the left, big QR on the right ---- */
   if(biz.qrCode||biz.accountNumber){
-    let qw=150,qh=150, qs=null;
-    if(biz.qrCode){ qs=await getImageSize(biz.qrCode); if(qs){ const k=Math.min(150/qs.w,150/qs.h); qw=qs.w*k; qh=qs.h*k; } }
-    const lines=(biz.bankName?1:0)+(biz.accountHolder?1:0)+(biz.accountNumber?1:0);
-    const boxH=40+lines*15+(biz.qrCode?qh+12:0)+26; need(boxH+6);
-    doc.setFillColor(248,249,251); doc.setDrawColor(213,218,225); doc.setLineDashPattern([3,3],0); doc.roundedRect(M+40,y,pw-2*M-80,boxH,10,10,'FD'); doc.setLineDashPattern([],0);
-    let by=y+24; doc.setFont('helvetica','bold'); doc.setFontSize(11); doc.setTextColor(18,22,28); doc.text('Scan to Pay',pw/2,by,{align:'center'}); by+=17;
-    doc.setFont('helvetica','normal'); doc.setFontSize(10); doc.setTextColor(95,104,116);
-    if(biz.bankName){ doc.text(biz.bankName,pw/2,by,{align:'center'}); by+=15; }
-    if(biz.accountHolder){ doc.text(biz.accountHolder,pw/2,by,{align:'center'}); by+=15; }
-    if(biz.accountNumber){ doc.setFont('helvetica','bold'); doc.setFontSize(13); doc.setTextColor(18,22,28); doc.text(biz.accountNumber,pw/2,by,{align:'center'}); by+=15; }
-    if(biz.qrCode&&qs){ try{ doc.addImage(biz.qrCode,imgFmt(biz.qrCode),(pw-qw)/2,by-2,qw,qh); by+=qh+12; }catch(e){} }
-    doc.setFont('helvetica','italic'); doc.setFontSize(8.5); doc.setTextColor(140,147,158);
-    doc.text('Please share this receipt as proof once payment is made.',pw/2,y+boxH-12,{align:'center'});
+    let qw=0,qh=0; const QD=180;
+    if(biz.qrCode){ const s=await getImageSize(biz.qrCode); qw=QD; qh=QD; if(s){ const k=Math.min(QD/s.w,QD/s.h); qw=s.w*k; qh=s.h*k; } }
+    if(y+Math.max(qh,100)+40>ph-36){ doc.addPage(); y=44; } y+=4; doc.setDrawColor(200); doc.setLineWidth(0.5); doc.line(M,y,pw-M,y); y+=24;
+    let py=y+8; doc.setFont('helvetica','bold'); doc.setFontSize(15); doc.setTextColor(...INK); doc.text('Scan to Pay',M,py); py+=22;
+    doc.setFont('helvetica','normal'); doc.setFontSize(11); doc.setTextColor(...GREY);
+    const tw=pw-2*M-qw-40;
+    if(biz.bankName){ doc.text(doc.splitTextToSize(biz.bankName,tw)[0],M,py); py+=16; }
+    if(biz.accountHolder){ doc.splitTextToSize(biz.accountHolder,tw).slice(0,2).forEach(l=>{ doc.text(l,M,py); py+=16; }); }
+    if(biz.accountNumber){ doc.setFont('helvetica','bold'); doc.setFontSize(16); doc.setTextColor(...INK); doc.text(doc.splitTextToSize(biz.accountNumber,tw)[0],M,py+4); py+=26; }
+    doc.setFont('helvetica','italic'); doc.setFontSize(9); doc.setTextColor(140,147,158); doc.text(doc.splitTextToSize('Please send proof of payment once paid.',tw),M,py+4);
+    if(biz.qrCode){ const qx=pw-M-qw; try{ doc.addImage(biz.qrCode,imgFmt(biz.qrCode),qx,y-6,qw,qh); doc.setDrawColor(205,210,217); doc.setLineWidth(0.6); doc.rect(qx-4,y-10,qw+8,qh+8); }catch(e){} }
+    y+=Math.max(qh,100);
   }
+
+  /* ---- footer band + page numbers ---- */
   const n=doc.getNumberOfPages();
-  if(n>1) for(let i=1;i<=n;i++){ doc.setPage(i); doc.setFont('helvetica','normal'); doc.setFontSize(8); doc.setTextColor(150); doc.text('Page '+i+' of '+n,pw/2,ph-24,{align:'center'}); }
+  for(let i=1;i<=n;i++){ doc.setPage(i); doc.setFillColor(18,22,29); doc.rect(0,ph-12,pw,12,'F'); doc.setFillColor(224,145,46); doc.rect(0,ph-15,pw,3,'F');
+    if(n>1){ doc.setFont('helvetica','normal'); doc.setFontSize(8); doc.setTextColor(150); doc.text('Page '+i+' of '+n,pw/2,ph-24,{align:'center'}); } }
   return {doc,r};
 }
 
@@ -1559,7 +1603,7 @@ function openReceiptPreview(id){
     +(tel?'<a class="btn btn-ghost wide" href="tel:'+attr(tel)+'">'+ic('phone',20)+'<span>Call '+escapeHtml(phone)+'</span></a>':'')
     +'</div><p class="tip">To attach the PDF in WhatsApp: tap <b>Share PDF</b>, then choose <b>WhatsApp</b> and the customer. “WhatsApp customer” opens their chat with a message only.</p>'
     +'<div class="rc-wrap">'+receiptHtml(r)+'</div>';
-  openSheet(sheetShell('Receipt · '+rcode(r),body,null));
+  openSheet(sheetShell('Invoice · '+rcode(r),body,null));
   preparePdf(id);
 }
 function setPdfButtons(state_){
@@ -1605,9 +1649,9 @@ function waNumber(phone){
 }
 function whatsappText(r){
   const t=receiptTotals(r), b=state.business, paid=r.status==='paid';
-  let s='Hi '+(r.customer||'')+', this is your receipt from '+(b.name||'our workshop')+'.\nReceipt No. '+rcode(r)+' ('+(r.date||'')+')'+(r.vehicle?'\nVehicle: '+r.vehicle:'')+'\nTotal: '+cur()+' '+money(t.total)+' – '+(paid?'PAID':'UNPAID');
+  let s='Hi '+(r.customer||'')+', this is your invoice from '+(b.name||'our workshop')+'.\nInvoice No. '+rcode(r)+' ('+(r.date||'')+')'+(vehicleText(r)?'\nVehicle: '+vehicleText(r):'')+'\nTotal: '+cur()+' '+money(t.total)+' – '+(paid?'PAID':'UNPAID');
   if(!paid&&b.accountNumber) s+='\n\nPay to: '+[b.bankName,b.accountHolder,b.accountNumber].filter(Boolean).join(' – ');
-  return s+'\n\n'+(b.note||'Thank you for your business.');
+  return s+'\n\n'+(b.note||'Thank You for Your Business!');
 }
 function whatsappChat(id){
   const r=state.receipts.find(x=>x.id===id); if(!r) return;
